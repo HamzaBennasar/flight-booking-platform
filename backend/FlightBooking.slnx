@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FlightBooking.API/FlightBooking.API.csproj" Id="9691be99-4a94-4983-b236-fe1be28c5394" />
+  <Project Path="FlightBooking.Application/FlightBooking.Application.csproj" Id="d8f0a27f-2387-4c7b-81a2-5408c7fb6a3e" />
+  <Project Path="FlightBooking.Domain/FlightBooking.Domain.csproj" Id="108c5177-a9f0-4ee0-bbc0-1d502a5f73d9" />
+  <Project Path="FlightBooking.Infrastructure/FlightBooking.Infrastructure.csproj" Id="48e49a8c-2a81-4251-9967-d6890dcc0e3d" />
+  <Project Path="FlightBooking.Tests/FlightBooking.Tests.csproj" Id="1d54a758-5b18-4d68-83f1-74ba5906d41e" />
+</Solution>
